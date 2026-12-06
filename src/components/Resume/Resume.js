@@ -25,9 +25,21 @@ function Resume() {
               {/*  EXPERIENCES AND EDUCATION */}
               <h3 className="resume-title">Work Experiences</h3>
               <Resumecontent
+                title="Technical Lead"
+                company="Pixentech Pvt. Ltd. "
+                date="( Jul 2024 - Present )"
+                content={[
+                  "Joined as Software Developer (Jul 2024); promoted to Senior Software Engineer (Apr 2025) and Technical Lead (Apr 2026).",
+                  "Lead and mentor 10+ engineers across a real-money football betting game, a casino slot platform and their back offices.",
+                  "Built the first version of 14 of the slot platform's 20 titles on a shared NestJS engine, and led the XML wallet-API integration with a global casino aggregator.",
+                  "Own architecture, code reviews, estimates and the two-week sprint releases."
+                ]}
+              />
+
+              <Resumecontent
                 title="Back End Developer"
                 company="CIDROY TECHNOLOGIES LLP "
-                date="( Jan 2023 - Present )"
+                date="( Jan 2023 - Feb 2024 )"
                 content={[
                   "Spearheaded crucial projects for a retail store, overseeing tasks from order generation to sales returns.",
                   "Implemented robust features such as WhatsApp and Telegram notifications, enhancing customer engagement and communication.",
@@ -39,9 +51,21 @@ function Resume() {
               />
 
               <Resumecontent
+                title="Junior Back-End Developer || MERN"
+                company="The DeveLearn Institute "
+                date="( Feb 2022 - Dec 2022 )"
+                content={[
+                  "Developed the Back-End of multi-tenant websites using a microservices architecture.",
+                  "Conducted a thorough study of data structures to propose algorithmic improvements and implemented new features accordingly.",
+                  "Implemented essential functionalities such as Multi-Tenant architecture, Multi-Tenant Authentication & Authorization, and managed AWS S3, EC2, Lambda, etc.",
+                  "Collaborated with interns to revamp the API, resulting in a more streamlined and flexible integration with third-party applications."
+                ]}
+              />
+
+              <Resumecontent
                 title="Full Stack Developer"
                 company="Ariantech Solutions Pvt. Ltd. "
-                date="( Dec 2021 - Dec 2022 )"
+                date="( Dec 2020 - Feb 2022 )"
                 content={[
                   "Spearheaded the development of 80% of the Back-End for financial and loanrelated websites.",
                   "Implemented robust and scalable solutions to enhance the overall performance of the applications.",
@@ -50,18 +74,6 @@ function Resume() {
                   "Successfully implemented and fine-tuned Role-Based Authentication and Authorization systems, enhancing security measures.",
                   "Integrated Email Notification services, streamlining communication channels for users and stakeholders.",
                   "Orchestrated the integration of a secure Payment Gateway, facilitating seamless and secure financial transactions.",
-                ]}
-              />
-
-              <Resumecontent
-                title="Junior Back-End Developer || MERN"
-                company="The DeveLearn Institute "
-                date="( Feb 2021 - Dec 2021 )"
-                content={[
-                  "Developed the Back-End of multi-tenant websites using a microservices architecture.",
-                  "Conducted a thorough study of data structures to propose algorithmic improvements and implemented new features accordingly.",
-                  "Implemented essential functionalities such as Multi-Tenant architecture, Multi-Tenant Authentication & Authorization, and managed AWS S3, EC2, Lambda, etc.",
-                  "Collaborated with interns to revamp the API, resulting in a more streamlined and flexible integration with third-party applications."
                 ]}
               />
             </Col>

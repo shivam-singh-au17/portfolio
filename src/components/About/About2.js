@@ -12,7 +12,7 @@ function About2() {
                         </h1>
                         <p className="home-about-body">
                             <span className="myabout first-about">
-                                Greetings, I'm Shivam Singh, an experienced Full Stack Web Developer from Mirzapur, Uttar Pradesh, India. I possess a comprehensive skill set in web development, honed through roles as a Back End Developer at Cidroy Technologies LLP, a Full Stack Developer at Ariantech Solutions Private Limited, and a Junior Back-End Developer specializing in the MERN stack at The DeveLearn Institute.
+                                Greetings, I'm Shivam Singh, an experienced Full Stack Web Developer from Mirzapur, Uttar Pradesh, India, currently working as a Technical Lead at Pixentech Pvt. Ltd. in Hyderabad. I possess a comprehensive skill set in web development, honed through roles as a Back End Developer at Cidroy Technologies LLP, a Full Stack Developer at Ariantech Solutions Private Limited, and a Junior Back-End Developer specializing in the MERN stack at The DeveLearn Institute.
                             </span>
                             <br />
                             <br />
